@@ -1452,7 +1452,7 @@
   <script>
     (() => {
       const STORAGE_KEY = "travel-english-pwa-v1";
-      const APP_VERSION = "v57";
+      const APP_VERSION = "v58";
       const DUAL_VOICE_KEY = "travel-english-pwa-dual-voice";
       const DUAL_VOICE_KEY_LEGACY = "travel-engl…oice";
       const DUAL_VOICE_DATES = new Set(["2027-01-07"]);
@@ -4551,13 +4551,11 @@
                             }
                           })
                         : null,
-                      googleStudyLink(line.text),
-                      micButton("line-" + i)
+                      googleStudyLink(line.text)
                     ])
                   ]),
                   langText("p", "bubble-en", line.text, "en", "line-" + i),
-                  m ? langText("p", "bubble-ko", m.text, "ko", "line-" + i) : null,
-                  micHost("line-" + i)
+                  m ? langText("p", "bubble-ko", m.text, "ko", "line-" + i) : null
                 ])
               ]);
             })
@@ -4584,11 +4582,9 @@
                           onClick: () => speakSingle(item.en)
                         })
                       : null,
-                    googleStudyLink(item.en),
-                    micButton("expr-" + i)
+                    googleStudyLink(item.en)
                   ])
-                ]),
-                micHost("expr-" + i)
+                ])
               ])
             )
           )
@@ -4607,11 +4603,9 @@
                     onClick: () => speakSingle(lesson.practice)
                   })
                 : null,
-              googleStudyLink(lesson.practice),
-              micButton("practice")
+              googleStudyLink(lesson.practice)
             ])
           ]),
-          micHost("practice"),
           lesson.practiceNote
             ? el("p", { class: "practice-note", text: lesson.practiceNote })
             : null
